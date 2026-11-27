@@ -28,8 +28,9 @@ body{margin:0;background:#F7F5EF}
 a{color:#0B6B43}a:hover{color:#08502F}
 details summary{cursor:pointer;list-style:none}
 details summary::-webkit-details-marker{display:none}
+.dd-menu{display:none}.dd:hover .dd-menu,.dd:focus-within .dd-menu{display:block}.dd-menu a:hover{background:#F2F0E9}
 .mobile-bar{display:none}
-@media (max-width:640px){.hdr-btns{display:none!important}.main-nav{flex-wrap:nowrap!important;overflow-x:auto;width:100%;white-space:nowrap}.mobile-bar{display:flex}body{padding-bottom:72px}}
+@media (max-width:640px){.hdr-btns{display:none!important}.main-nav{flex-wrap:nowrap!important;overflow-x:auto;width:100%;white-space:nowrap}.dd-menu{display:none!important}.mobile-bar{display:flex}body{padding-bottom:72px}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://tamarasad.github.io/benin/code-promo/#webpage","url":"https://tamarasad.github.io/benin/code-promo/","name":"Code promo 1xBet Bénin 2026 : beninonex pour les nouveaux joueurs","description":"Code promo 1xBet Bénin 2026 : beninonex. Où mettre le code, comment l’utiliser par téléphone, e-mail ou en un clic, et que faire s’il ne marche pas.","inLanguage":"fr-BJ","dateModified":"2026-11-27","isPartOf":{"@type":"WebSite","@id":"https://tamarasad.github.io/benin/#website","name":"PariGuide Bénin","url":"https://tamarasad.github.io/benin/","inLanguage":"fr-BJ"},"publisher":{"@type":"Organization","name":"PariGuide Bénin","url":"https://tamarasad.github.io/benin/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://tamarasad.github.io/benin/"},{"@type":"ListItem","position":2,"name":"Code promo","item":"https://tamarasad.github.io/benin/code-promo/"}]}</script>
@@ -62,7 +63,13 @@ details summary::-webkit-details-marker{display:none}
 <a href="../#depot-retrait" style="color: #14211B; text-decoration: none; padding: 10px 0">Dépôt &amp; retrait</a>
 <a href="../#sports" style="color: #14211B; text-decoration: none; padding: 10px 0">Sports</a>
 <a href="../#casino" style="color: #14211B; text-decoration: none; padding: 10px 0">Casino</a>
-<a href="../#application" style="color: #14211B; text-decoration: none; padding: 10px 0">Application</a>
+<div class="dd" style="position: relative">
+<a href="../application/" style="color: #14211B; text-decoration: none; padding: 10px 0; display: inline-flex; align-items: center; gap: 4px">Application <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
+<div class="dd-menu" style="position: absolute; top: 100%; left: -12px; min-width: 230px; background: #FFFFFF; border: 1px solid #E3E0D6; border-radius: 12px; box-shadow: 0 12px 30px rgba(0,0,0,0.12); padding: 6px; z-index: 40">
+<a href="../application/android/" style="display: block; padding: 11px 12px; border-radius: 8px; color: #14211B; text-decoration: none">1xBet APK pour Android</a>
+<a href="../application/ios/" style="display: block; padding: 11px 12px; border-radius: 8px; color: #14211B; text-decoration: none">1xBet iPhone et iOS</a>
+</div>
+</div>
 <a href="#faq" style="color: #14211B; text-decoration: none; padding: 10px 0">FAQ</a>
 </nav>
 </div>
@@ -261,7 +268,8 @@ details summary::-webkit-details-marker{display:none}
 </div>
 </div>
 <script>
-document.getElementById('copy-btn').addEventListener('click', function () {
+var copyBtn = document.getElementById('copy-btn');
+if (copyBtn) copyBtn.addEventListener('click', function () {
   try { navigator.clipboard.writeText(document.getElementById('promo').value); } catch (e) {}
   this.textContent = 'Copié !';
 });
